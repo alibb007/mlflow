@@ -2776,6 +2776,28 @@
       },
       "last_updated_at": "2026-12-08"
     },
+    "system.ai.claude-fable-5-1-pre-efs-zdr": {
+      "mode": "chat",
+      "context_window": {
+        "max_input": 1000000,
+        "max_output": 128000
+      },
+      "pricing": {
+        "input_per_million_tokens": 9.99999,
+        "output_per_million_tokens": 50.00002,
+        "cache_read_per_million_tokens": 0.24997,
+        "cache_write_per_million_tokens": 12.49997,
+        "cache_write_1hr_per_million_tokens": 19.99998
+      },
+      "capabilities": {
+        "function_calling": true,
+        "vision": true,
+        "reasoning": true,
+        "prompt_caching": true,
+        "response_schema": false
+      },
+      "last_updated_at": "2026-12-31"
+    },
     "system.ai.claude-fable-5-2": {
       "mode": "chat",
       "context_window": {
@@ -2797,6 +2819,28 @@
         "response_schema": false
       },
       "last_updated_at": "2026-11-12"
+    },
+    "system.ai.claude-fable-5-2-pre-efs-zdr": {
+      "mode": "chat",
+      "context_window": {
+        "max_input": 1000000,
+        "max_output": 128000
+      },
+      "pricing": {
+        "input_per_million_tokens": 8.00002,
+        "output_per_million_tokens": 40.00003,
+        "cache_read_per_million_tokens": 0.19999,
+        "cache_write_per_million_tokens": 9.99999,
+        "cache_write_1hr_per_million_tokens": 15.99997
+      },
+      "capabilities": {
+        "function_calling": true,
+        "vision": true,
+        "reasoning": true,
+        "prompt_caching": true,
+        "response_schema": false
+      },
+      "last_updated_at": "2026-12-31"
     },
     "system.ai.claude-opus-5-6": {
       "mode": "chat",

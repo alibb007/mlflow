@@ -17579,12 +17579,12 @@
       },
       "capabilities": {
         "function_calling": true,
-        "vision": false,
+        "vision": true,
         "reasoning": false,
         "prompt_caching": false,
         "response_schema": false
       },
-      "last_updated_at": "2026-12-23"
+      "last_updated_at": "2026-12-31"
     },
     "eu.twelvelabs.marengo-embed-2-7-v1:0": {
       "mode": "embedding",
@@ -21202,13 +21202,13 @@
       },
       "capabilities": {
         "function_calling": true,
-        "vision": false,
+        "vision": true,
         "reasoning": false,
         "prompt_caching": false,
         "response_schema": false
       },
       "deprecation_date": "2027-03-30",
-      "last_updated_at": "2026-10-27"
+      "last_updated_at": "2026-12-31"
     },
     "meta.llama4-scout-17b-instruct-v1:0": {
       "mode": "chat",
@@ -21228,13 +21228,13 @@
       },
       "capabilities": {
         "function_calling": true,
-        "vision": false,
+        "vision": true,
         "reasoning": false,
         "prompt_caching": false,
         "response_schema": false
       },
       "deprecation_date": "2027-03-30",
-      "last_updated_at": "2026-10-27"
+      "last_updated_at": "2026-12-31"
     },
     "minimax.minimax-m2": {
       "mode": "chat",
@@ -21689,12 +21689,12 @@
       },
       "capabilities": {
         "function_calling": true,
-        "vision": false,
+        "vision": true,
         "reasoning": false,
         "prompt_caching": false,
         "response_schema": false
       },
-      "last_updated_at": "2026-12-23"
+      "last_updated_at": "2026-12-31"
     },
     "mistral.voxtral-mini-3b-2507": {
       "mode": "chat",
@@ -30361,13 +30361,13 @@
       },
       "capabilities": {
         "function_calling": true,
-        "vision": false,
+        "vision": true,
         "reasoning": false,
         "prompt_caching": false,
         "response_schema": false
       },
       "deprecation_date": "2027-03-30",
-      "last_updated_at": "2026-10-27"
+      "last_updated_at": "2026-12-31"
     },
     "us.meta.llama4-scout-17b-instruct-v1:0": {
       "mode": "chat",
@@ -30387,13 +30387,13 @@
       },
       "capabilities": {
         "function_calling": true,
-        "vision": false,
+        "vision": true,
         "reasoning": false,
         "prompt_caching": false,
         "response_schema": false
       },
       "deprecation_date": "2027-03-30",
-      "last_updated_at": "2026-10-27"
+      "last_updated_at": "2026-12-31"
     },
     "us.mistral.pixtral-large-2502-v1:0": {
       "mode": "chat",
@@ -30414,12 +30414,12 @@
       },
       "capabilities": {
         "function_calling": true,
-        "vision": false,
+        "vision": true,
         "reasoning": false,
         "prompt_caching": false,
         "response_schema": false
       },
-      "last_updated_at": "2026-12-23"
+      "last_updated_at": "2026-12-31"
     },
     "us.moonshotai.kimi-k3": {
       "mode": "chat",
